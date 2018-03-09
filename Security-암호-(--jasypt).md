@@ -13,8 +13,8 @@
      ("123456") == ("21fefa$fae!")
 
 ## III. 암호화(Encryption)&복호화(Decryption)
-  - 암호화(Encryption) : 평문("123456")을 암호문("21fefa$fae!")으로 변환하는 과정<br>
-  - 복호화(Decryption) : 암호문("21fefa$fae!")을 평문("123456")으로 변환하는 과정
+  - 암호화(Encryption) : 평문("123456")을 암호문("21fefa$fae!")으로 **변환하는 과정**<br>
+  - 복호화(Decryption) : 암호문("21fefa$fae!")을 평문("123456")으로 **변환하는 과정**
 
     ### 1) 변환 알고리즘 <br>
        - 암호화 변환 과정에는 2 가지 알고리즘을 사용한다. <br>
@@ -25,7 +25,7 @@
          ex) 사용자 패스워드 (사용자패스워드는 다시 복호화해서 식별할 필요가없다) <br>
 
              ### a)단방향 암호의 종류 (해시함수 대표적인것만 모음) <br>
-                해시 함수사용의 중요성 (http://ppss.kr/archives/17026 STEP2, 3부분참고)<br>
+                해시 함수사용의 중요성 (http://ppss.kr/archives/16823 STEP2, 3부분참고)<br>
                - SHA(대표적인 해시함수)<br>
 
                - (아래는 sha를 보안해 좀더 쉽게사용가능)           
@@ -34,7 +34,7 @@
                - PBKDF2 <br>
 
                 해시함수 보안(솔팅-다이제스트) http://d2.naver.com/helloworld/318732 <br>
-http://ppss.kr/archives/17026 STEP4참고 <br>
+http://ppss.kr/archives/16823 STEP4참고 <br>
 
              ### b)실제 적용 코드
                 - SHA (url) <br>
