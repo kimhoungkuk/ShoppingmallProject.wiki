@@ -39,10 +39,11 @@
 http://ppss.kr/archives/16823 STEP4참고 <br>
 
              ### b)실제 적용 코드
-                - SHA (url) <br>
-                - bcrypt (url) <br>
-                - scrypt (url) <br>
-                - PBKDF2 (url)<br>
+                - SHA (http://blog.kindler.io/java-encrypt/) <br>
+                - bcrypt (http://vip00112.tistory.com/39, http://kingle1024.tistory.com/11) <br>
+                - scrypt (url 안나옴) PBKDF2의 강화판. 굼벵이 같은 해싱 속도로 유명하다<br>
+                - PBKDF2 (url 안나옴) 미국 정부기관에서 승인할 정도로 검증된 암호학적 해시 알고리즘이다.<br>
+                - Bcrypt를 제일 많이쓴다고 한다 <br>
 
          ### 1-2) 양방향 알고리즘 
            - 평문을 암호화 하며, 다시 평문으로 되돌릴 수 있다(암호화+복호화) <br>
@@ -56,15 +57,15 @@ http://ppss.kr/archives/16823 STEP4참고 <br>
                       주로 인증에 많이 쓰인다
                 - RSA (공개키 암호시스템의 하나로 암호화뿐만 아니라 전자서명이 가능한 최초의 알고리즘) <br>
 
-                 대칭/비대칭형 비교: https://sungjk.github.io/2016/09/30/Security.html
+                  대칭/비대칭형 비교: https://sungjk.github.io/2016/09/30/Security.html
 
              ### b)실제 적용 코드
-                - AES (url) <br>
-                - RSA (url) <br>
+                - AES (http://blog.kindler.io/java-encrypt/) <br>
+                - RSA (https://www.holaxprogramming.com/2017/06/12/encryption-with-rsa/) <br>
 
 암호종류 위키: https://namu.wiki/w/%EC%95%94%ED%98%B8%20%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98 <br>
 암호화 개념참고 :http://blog.kindler.io/java-encrypt/ <br>
-
+참고자료: http://www.codeok.net/%ED%8C%A8%EC%8A%A4%EC%9B%8C%EB%93%9C%20%EB%B3%B4%EC%95%88%EC%9D%98%20%EA%B8%B0%EC%88%A0
 # IV. Jasypt (제이 싀뜨)
   - 전부다 필요없다 Jasypt로 단방향 양방향 모두 구현이 가능하다
 
