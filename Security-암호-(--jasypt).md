@@ -61,5 +61,8 @@ http://ppss.kr/archives/17026 STEP4참고 <br>
 암호종류 위키: https://namu.wiki/w/%EC%95%94%ED%98%B8%20%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98 <br>
 암호화 개념참고 :http://blog.kindler.io/java-encrypt/ <br>
 
-# Jasypt (제이 싀뜨)
-전부다 필요없다 Jasypt로 단방향 양방향 모두 구현이 가능하다
+# IV. Jasypt (제이 싀뜨)
+  - 전부다 필요없다 Jasypt로 단방향 양방향 모두 구현이 가능하다
+
+ db properties 적용방법  
+http://blusky10.tistory.com/266
